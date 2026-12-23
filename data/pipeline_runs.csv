@@ -1,0 +1,6 @@
+run_id,pipeline,status,duration_seconds,error_code
+r001,DailySales,Succeeded,120,
+r002,DailySales,Failed,30,AuthenticationFailed
+r003,CustomerLoad,Failed,60,Timeout
+r004,DailySales,Succeeded,950,
+r005,CustomerLoad,Succeeded,90,
