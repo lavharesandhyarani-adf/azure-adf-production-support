@@ -54,3 +54,14 @@ See [support runbook](docs/runbook.md) for configuration and recovery steps. The
 
 ## Author
 Sandhyarani Lavhare — Azure Data Engineering / Production Support portfolio.
+
+## Extended portfolio modules
+- [Incremental load](src/incremental_load.py): SQLite demonstration with atomic checkpoint and upsert.
+- [SQL extraction](sql/incremental_extract.sql): bounded watermark example.
+- [Databricks Delta notebook](databricks/orders_to_delta.py): validation and merge.
+- [RCA scenarios](docs/rca-scenarios.md) and [interview guide](docs/interview-guide.md).
+- [Monitoring KQL](docs/monitoring-kql.md).
+- [Cloud deployment checklist](docs/cloud-deployment.md).
+
+## CI and deployment status
+[GitHub Actions](https://github.com/lavharesandhyarani-adf/azure-adf-production-support/actions) runs local unit tests and syntax checks. Four prior CI runs passed. The manual sandbox deployment workflow is a scaffold requiring exported ARM templates, Azure OIDC configuration and environment variables. It has not been executed. No live Azure deployment is claimed.
